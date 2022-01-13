@@ -8,7 +8,7 @@ Another reason is that the Linux live patching approaches (includes [kpatch](htt
 Note that the approach of RapidPatch can also be implemented in Linux kernel or userspace to use a single eBPF patch to fix the bugs across different libraries and instructions sets. 
 
 ### 2. License of RapidPatch
-RapidPatch is licensed with GPL V3 and you can use it for free but need to open source the changes.
+The license is GPL V3 and you can use it for free but need to open source the changes.
 
 ### 3. Future maintaining of RapidPatch
 We will continue to maintain the RapidPatch and release it as an IoT library for the major RTOSs (e.g. Zephyr, NuttX, LiteOS). We will rewrite the libebpf as a standalone eBPF runtime.
